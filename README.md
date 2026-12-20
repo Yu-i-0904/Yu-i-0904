@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=2800&amp;pause=900&amp;color=7AA2F7&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Web+%26+Android+Developer;TypeScript+%2F+Next.js;PHP+%2F+Laravel+%2F+Rails;Kotlin+%2F+Android" alt="Web and Android developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=2800&amp;pause=900&amp;color=7AA2F7&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Web+Engineer;Ruby+%2F+React;4+years+of+experience" alt="Web engineer using Ruby and React" />
 </p>
 
 <p align="center">
@@ -12,10 +12,9 @@
 
 ## About
 
-こんにちは。Web と Android の開発をしています。
+こんにちは。Webエンジニア歴4年です。
 
-- Kotlin で Android アプリを作り、PHP で Web アプリと LINE Bot を実装してきました
-- いまは TypeScript / Next.js を中心に Web アプリを作っています
+- おもに Ruby と React で開発しています
 - 学習メモは [TIL](https://github.com/Yu-i-0904/TIL) に残しています
 - データベース、ソフトウェアアーキテクチャ、情報処理安全確保支援士の学習も進めています
 
@@ -23,28 +22,20 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,php,laravel,ruby,rails,kotlin,androidstudio,python,postgres,mysql,prisma,tailwind,git,github&amp;theme=dark&amp;perline=9" alt="Tech stack" />
+    <img src="https://skillicons.dev/icons?i=ruby,rails,js,react,ts,nextjs,php,laravel,python,postgres,mysql,prisma,tailwind,git,github&amp;theme=dark&amp;perline=8" alt="Tech stack" />
   </a>
 </p>
 
 ## GitHub Stats
 
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <a href="https://github.com/anuraghazra/github-readme-stats">
-          <img src="https://github-readme-stats.vercel.app/api?username=Yu-i-0904&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;hide_rank=true&amp;count_private=true&amp;include_all_commits=true" alt="GitHub stats" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/anuraghazra/github-readme-stats">
-          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yu-i-0904&amp;layout=donut&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8" alt="Top languages" />
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
+<p align="center">
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img src="https://github-readme-stats.vercel.app/api?username=Yu-i-0904&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;hide_rank=true&amp;count_private=true&amp;include_all_commits=true" alt="GitHub stats" />
+  </a>
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yu-i-0904&amp;layout=donut&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8" alt="Top languages" />
+  </a>
+</p>
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
