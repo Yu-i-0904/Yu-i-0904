@@ -30,11 +30,9 @@ Webエンジニア歴4年です。
 
 <p align="center">
   <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api?username=Yu-i-0904&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;hide_rank=true&amp;count_private=true&amp;include_all_commits=true" alt="GitHub stats" />
+    <img align="top" src="https://github-readme-stats.vercel.app/api?username=Yu-i-0904&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;hide_rank=true&amp;count_private=true&amp;include_all_commits=true" alt="GitHub stats" />
   </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yu-i-0904&amp;layout=donut&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8" alt="Top languages" />
-  </a>
+  <img align="top" src="./assets/top-languages.svg" alt="Top languages across public and private repositories" />
 </p>
 
 <p align="center">
@@ -60,17 +58,6 @@ Webエンジニア歴4年です。
 <p align="center">
   <img alt="Contribution snake animation" src="./assets/github-contribution-grid-snake-dark.svg" />
 </p>
-
-## Public Projects
-
-| Project | Description | Stack |
-| --- | --- | --- |
-| [TIL](https://github.com/Yu-i-0904/TIL) | フレームワーク、データベース、設計、セキュリティの学習メモ | Notes |
-| [ramen](https://github.com/Yu-i-0904/ramen) | 位置情報から近くのラーメン店を返す LINE Bot | PHP |
-| [today-menu](https://github.com/Yu-i-0904/today-menu) | Android アプリ | Kotlin |
-| [Business-Card](https://github.com/Yu-i-0904/Business-Card) | 名刺アプリ | Kotlin |
-| [High-Low](https://github.com/Yu-i-0904/High-Low) | ハイアンドロー | Kotlin |
-| [MyFirstApp](https://github.com/Yu-i-0904/MyFirstApp) | 最初の Android アプリ | Kotlin |
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:414868,100:1a1b27&amp;height=90&amp;section=footer" alt="" />
