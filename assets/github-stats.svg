@@ -7,8 +7,8 @@
   role="img"
   aria-labelledby="titleId descId"
 >
-  <title id="titleId">GitHubの活動</title>
-  <desc id="descId">プライベートリポジトリを含む集計。獲得スター 0、コミット 617、プルリクエスト 170、Issue 1、コントリビューション 821。</desc>
+  <title id="titleId">Yu-i-0904's GitHub Stats</title>
+  <desc id="descId">Totals including private repositories. Total Stars Earned 0, Total Commits 617, Total PRs 170, Total Issues 1, Total Contributions 821.</desc>
   <style>
     .header {
       font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -24,20 +24,20 @@
     }
   </style>
   <rect x="0.5" y="0.5" rx="4.5" width="339" height="194" fill="#1a1b27" stroke="#1a1b27" stroke-opacity="0" />
-  <text x="22" y="32" class="header">GitHubの活動</text>
+  <text x="22" y="32" class="header">Yu-i-0904's GitHub Stats</text>
 
-  <text x="22" y="64" class="label">獲得スター</text>
+  <text x="22" y="64" class="label">Total Stars Earned</text>
   <text x="318" y="64" class="value" text-anchor="end">0</text>
 
-  <text x="22" y="90" class="label">コミット</text>
+  <text x="22" y="90" class="label">Total Commits</text>
   <text x="318" y="90" class="value" text-anchor="end">617</text>
 
-  <text x="22" y="116" class="label">プルリクエスト</text>
+  <text x="22" y="116" class="label">Total PRs</text>
   <text x="318" y="116" class="value" text-anchor="end">170</text>
 
-  <text x="22" y="142" class="label">Issue</text>
+  <text x="22" y="142" class="label">Total Issues</text>
   <text x="318" y="142" class="value" text-anchor="end">1</text>
 
-  <text x="22" y="168" class="label">コントリビューション</text>
+  <text x="22" y="168" class="label">Total Contributions</text>
   <text x="318" y="168" class="value" text-anchor="end">821</text>
 </svg>

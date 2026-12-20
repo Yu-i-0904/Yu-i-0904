@@ -29,7 +29,7 @@ Webエンジニア歴4年です。
 ## GitHub Stats
 
 <p align="center">
-  <img align="top" src="./assets/github-stats.svg" alt="GitHub activity including private repositories" />
+  <img align="top" src="./assets/github-stats.svg" alt="GitHub stats including private repositories" />
   <img align="top" src="./assets/top-languages.svg" alt="Top languages across public and private repositories" />
 </p>
 
