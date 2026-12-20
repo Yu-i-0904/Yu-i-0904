@@ -29,9 +29,7 @@ Webエンジニア歴4年です。
 ## GitHub Stats
 
 <p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img align="top" src="https://github-readme-stats.vercel.app/api?username=Yu-i-0904&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;hide_rank=true&amp;count_private=true&amp;include_all_commits=true" alt="GitHub stats" />
-  </a>
+  <img align="top" src="./assets/github-stats.svg" alt="GitHub stats including private repositories" />
   <img align="top" src="./assets/top-languages.svg" alt="Top languages across public and private repositories" />
 </p>
 
