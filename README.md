@@ -12,7 +12,7 @@
 
 ## About
 
-こんにちは。Webエンジニア歴4年です。
+Webエンジニア歴4年です。
 
 - おもに Ruby と React で開発しています
 - 学習メモは [TIL](https://github.com/Yu-i-0904/TIL) に残しています
